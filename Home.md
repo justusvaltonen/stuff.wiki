@@ -1,0 +1,2 @@
+Welcome to the stuff wiki!
+Lets see what happens if I press random github-buttons. My aim is to aquire the full content of a folder including the folder itself and it's subfolders without consulting youtube.
